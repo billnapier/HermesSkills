@@ -2,7 +2,6 @@
 name: sharks-ice-locker-room
 description: Find rink and locker-room assignments for hockey events.
 version: 0.2.0
-author: Bill Napier, Hermes Agent
 license: Apache-2.0
 platforms: [linux, macos, windows]
 metadata:
